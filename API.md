@@ -1,4 +1,4 @@
-# simple 2b matrix library api
+# simple 2d matrix library api
 
 ## A.set(m value, n value, new dat)
 sets the data in a co-ordinate, returns deleted data
